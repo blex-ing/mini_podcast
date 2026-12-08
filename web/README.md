@@ -6,7 +6,7 @@ Interfaz React + TypeScript estricto + Vite. Se despliega como **Cloudflare Work
 
 ```bash
 cd web
-npm install
+npm ci
 npm run build
 npm run dev
 ```
@@ -16,7 +16,7 @@ npm run dev
 Conecta el repositorio `blex-ing/mini_podcast` en Cloudflare → Workers & Pages → Create → Import Git repository → Worker.
 
 - Project name: `mini-podcast`
-- Production branch: `master` (importante: el default de GitHub sigue siendo `main` hasta cambiarlo)
+- Production branch: `master` (también es la rama por defecto en GitHub; `main` queda como referencia histórica)
 - Path (repositorio): `/`
 - Build command: `cd web && npm install && npm run build`
 - Deploy command: `npx wrangler deploy`
@@ -27,7 +27,7 @@ Conecta el repositorio `blex-ing/mini_podcast` en Cloudflare → Workers & Pages
 
 **Atención:** `wrangler.jsonc` en la raíz es imprescindible. Publica `./web/dist` como assets estáticos con fallback SPA. El ajuste de directorio web se hace en el comando de build; no hay que cambiar el Path del repositorio a `web`.
 
-Cloudflare crea URL `*.workers.dev` al completar el primer deploy; este repositorio no acredita por sí solo que exista un despliegue publicado.
+Cloudflare crea una URL de vista previa al desplegar la rama de release. Antes de fusionar, usa el enlace del despliegue mostrado en el PR o en Workers Builds, verifica que corresponda al commit candidato y abre Studio y Roadmap. Un CI verde no confirma que la vista previa esté disponible. Consulta el [procedimiento de despliegue y validación](../documentacion/DESPLIEGUE_CLOUDFLARE.md).
 
 ## Persistencia opcional
 

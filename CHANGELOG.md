@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.5.1 — Floorplan, retención y auditoría
+- Estándar de ingeniería Floorplan con generación local y control en CI.
+- Retención de artefactos por clase y presupuesto antes de la subida, sin tocar releases oficiales.
+- Dependencias de lint actualizadas con auditoría npm sin vulnerabilidades detectadas.
+
 ## v0.5.0 — Glass híbrido, QA visual y CI segura
 - Glass híbrido compartido en navegación, los dos paneles de Studio y los tres KPI de Roadmap.
 - Fallback ligero de KPI en móviles y soporte para transparencia/movimiento reducidos.

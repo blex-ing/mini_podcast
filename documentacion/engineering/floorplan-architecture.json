@@ -1,0 +1,124 @@
+{
+  "$schema": "floorplan/architecture@1",
+  "project": {
+    "name": "Mini Podcast",
+    "summary": "Interfaz web de episodios y hoja de ruta, integración Supabase y recopilación de información.",
+    "entrypoints": [
+      "web/src/main.tsx"
+    ]
+  },
+  "audience": "developers",
+  "include": [
+    "code",
+    "config",
+    "data"
+  ],
+  "ignore": [
+    "documentacion/**",
+    "floorplan/**",
+    "floorplan-review/**",
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/*.min.js",
+    "**/.env",
+    "**/.env.*"
+  ],
+  "nodes": [
+    {
+      "id": "web",
+      "label": "Aplicación web",
+      "kind": "ui",
+      "paths": [
+        "web/**"
+      ],
+      "summary": "Aplicación web — ámbito de archivos identificado en el árbol de Mini Podcast."
+    },
+    {
+      "id": "web.episodes",
+      "label": "Episodios y servicios",
+      "kind": "feature",
+      "paths": [
+        "web/src/domain/**",
+        "web/src/services/**",
+        "web/src/lib/**"
+      ],
+      "summary": "Episodios y servicios — ámbito de archivos identificado en el árbol de Mini Podcast.",
+      "parent": "web"
+    },
+    {
+      "id": "web.roadmap",
+      "label": "Hoja de ruta",
+      "kind": "feature",
+      "paths": [
+        "web/src/RoadmapPage.tsx",
+        "web/src/data/**"
+      ],
+      "summary": "Hoja de ruta — ámbito de archivos identificado en el árbol de Mini Podcast.",
+      "parent": "web"
+    },
+    {
+      "id": "web.ui",
+      "label": "Interfaz y diseño",
+      "kind": "library",
+      "paths": [
+        "web/src/ui/**",
+        "web/src/styles/**",
+        "web/src/styles.css"
+      ],
+      "summary": "Interfaz y diseño — ámbito de archivos identificado en el árbol de Mini Podcast.",
+      "parent": "web"
+    },
+    {
+      "id": "supabase",
+      "label": "Configuración Supabase",
+      "kind": "data",
+      "paths": [
+        "supabase/**"
+      ],
+      "summary": "Configuración Supabase — ámbito de archivos identificado en el árbol de Mini Podcast."
+    },
+    {
+      "id": "collection",
+      "label": "Recopilación de información",
+      "kind": "script",
+      "paths": [
+        "2_recopilacion_info/**"
+      ],
+      "summary": "Recopilación de información — ámbito de archivos identificado en el árbol de Mini Podcast."
+    },
+    {
+      "id": "infra",
+      "label": "Construcción y CI",
+      "kind": "infra",
+      "summary": "Configuración, automatización y archivos de raíz.",
+      "paths": [
+        ".github/**",
+        "wrangler.jsonc",
+        "**"
+      ],
+      "exclude": []
+    }
+  ],
+  "tour": [
+    {
+      "node": "web",
+      "title": "Aplicación web",
+      "note": "Aplicación web — ámbito de archivos identificado en el árbol de Mini Podcast."
+    },
+    {
+      "node": "supabase",
+      "title": "Configuración Supabase",
+      "note": "Configuración Supabase — ámbito de archivos identificado en el árbol de Mini Podcast."
+    },
+    {
+      "node": "collection",
+      "title": "Recopilación de información",
+      "note": "Recopilación de información — ámbito de archivos identificado en el árbol de Mini Podcast."
+    },
+    {
+      "node": "infra",
+      "title": "Construcción y CI",
+      "note": "Configuración, automatización y archivos de raíz."
+    }
+  ]
+}
