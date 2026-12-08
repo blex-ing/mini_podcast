@@ -30,3 +30,5 @@ tmp/
 .idea/
 .vscode/
 .DS_Store
+/floorplan/
+/floorplan-review/
