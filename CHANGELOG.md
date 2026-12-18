@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.5.3
+
+- Completa las notas del pie publicado y valida que las futuras releases lleven notas antes de etiquetarlas. Sin cambios de interfaz.
+
 ## v0.5.2
 
 - Separa el copyright de Mini Podcast del crédito a ALI-TIO TECH, sin cambiar la navegación.
