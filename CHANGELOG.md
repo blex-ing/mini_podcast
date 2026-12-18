@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.5.2
+
+- Separa el copyright de Mini Podcast del crédito a ALI-TIO TECH, sin cambiar la navegación.
+
 ## v0.5.1 — Floorplan, retención y auditoría
 - Estándar de ingeniería Floorplan con generación local y control en CI.
 - Retención de artefactos por clase y presupuesto antes de la subida, sin tocar releases oficiales.
