@@ -19,7 +19,7 @@ GitHub es la fuente de verdad. Se adopta el proceso probado en Yachay Kichwa, ad
 ## Ciclo de release
 1. Crear `release/vX.Y.Z` desde `develop` con una selección coherente de cambios.
 2. Congelar funcionalidades: solo fixes, documentación, versión y estabilización.
-3. Ejecutar CI + QA de flujos: URL → extracción → resumen → generación de audio, según los módulos implementados.
+3. Comprobar que las notas versionadas no estén vacías (`test -s documentacion/releases/vX.Y.Z.md`, sustituyendo `vX.Y.Z` por la versión). CI rechaza la rama de release si faltan; publicación repite el chequeo antes de crear el tag. Ejecutar CI + QA de flujos: URL → extracción → resumen → generación de audio, según los módulos implementados.
 4. PR `release/vX.Y.Z` → `master` y merge tras aprobación.
 5. Crear tag `vX.Y.Z` y GitHub Release con notas.
 6. Sincronizar `master` → `develop` para recuperar fixes de release.
